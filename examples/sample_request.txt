@@ -1,0 +1,1 @@
+Build a FastAPI todo API for a small team. It should support creating tasks, listing tasks, editing title and description, marking tasks complete, deleting tasks, and include tests plus a README.

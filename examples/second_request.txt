@@ -1,0 +1,1 @@
+Build a small backend prototype for tracking personal tasks. The demo must be easy for reviewers to run locally and should include agent logs, tests, and documentation.

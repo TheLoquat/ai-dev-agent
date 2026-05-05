@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-dev-agent"
+version = "0.1.0"
+description = "A reviewable multi-agent workflow that turns natural language requests into runnable software demos."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "AI Dev Agent Contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+demo = [
+  "fastapi>=0.111.0",
+  "uvicorn>=0.30.0",
+  "pytest>=8.0.0",
+  "httpx>=0.27.0",
+]
+
+[project.scripts]
+ai-dev-agent = "ai_dev_agent.cli:main"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["."]
